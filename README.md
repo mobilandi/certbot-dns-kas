@@ -48,7 +48,7 @@ To use this plugin with [Nginx Proxy Manager](https://nginxproxymanager.com/), y
    "kas": {
      "name": "All-Inkl (KAS)",
      "package_name": "certbot-dns-kas",
-     "version": "~=0.2.0",
+     "version": "~=1.0",
      "dependencies": "",
      "credentials": "dns_kas_user = your_kas_user\ndns_kas_password = your_kas_password",
      "full_plugin_name": "dns-kas"
