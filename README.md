@@ -48,8 +48,8 @@ To use this plugin with [Nginx Proxy Manager](https://nginxproxymanager.com/), y
    "kas": {
      "name": "All-Inkl (KAS)",
      "package_name": "certbot-dns-kas",
-     "version": "~=0.1.2",
-     "dependencies": "kasserver",
+     "version": "~=0.2.0",
+     "dependencies": "",
      "credentials": "dns_kas_user = your_kas_user\ndns_kas_password = your_kas_password",
      "full_plugin_name": "dns-kas"
    }
@@ -62,9 +62,12 @@ To use this plugin with [Nginx Proxy Manager](https://nginxproxymanager.com/), y
 ### Running Tests
 ```bash
 pip install -e .
-pip install pytest mock certbot
+pip install pytest
 python -m pytest tests
 ```
 
-## Credits
-Based on the `kasserver` python library.
+## How it works
+The plugin talks to the All-Inkl KAS SOAP API directly (only `requests` is
+required at runtime) and resolves the correct DNS zone from your account's
+domain list, so it works for any TLD depth including multi-label suffixes such
+as `.or.at` or `.co.uk`.

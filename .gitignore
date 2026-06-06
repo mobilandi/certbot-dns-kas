@@ -42,4 +42,6 @@ coverage.xml
 credentials.ini
 .env
 
-verify_refactor.py
+# Local debugging / temporary tools
+*.log
+kas_capture.py
